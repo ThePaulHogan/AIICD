@@ -136,6 +136,13 @@ ENV/
 env.bak/
 venv.bak/
 
+# AIICD generated artifacts and sensitive operational data
+logs/
+decoded/
+decoding/
+*.snticd
+resource/vulcan.csv
+
 # Spyder project settings
 .spyderproject
 .spyproject
